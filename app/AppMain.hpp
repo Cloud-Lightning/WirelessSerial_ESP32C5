@@ -1,0 +1,6 @@
+#ifndef WIRELESS_SERIAL_APP_MAIN_HPP
+#define WIRELESS_SERIAL_APP_MAIN_HPP
+
+void AppMain();
+
+#endif /* WIRELESS_SERIAL_APP_MAIN_HPP */

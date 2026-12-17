@@ -1,0 +1,3 @@
+[submodule "Clight"]
+	path = Clight
+	url = https://github.com/Cloud-Lightning/Clight.git
