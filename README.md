@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/Submodule-Clight-7c3aed?style=flat-square" alt="Clight">
   <img src="https://img.shields.io/badge/CAN--FD-64B_%2B_BRS-ea580c?style=flat-square" alt="CAN-FD">
   <img src="https://img.shields.io/badge/Wi--Fi_6-2.4G_%2F_5G-0284c7?style=flat-square" alt="Wi-Fi 6">
-  <img src="https://img.shields.io/badge/License-MIT-16a34a?style=flat-square" alt="MIT License">
+  <img src="https://img.shields.io/badge/License-GPL--3.0-2563eb?style=flat-square" alt="GPL-3.0 License">
 </p>
 
 **Rotor-C5** 是面向机器人与汽车总线调试的 ESP32-C5 双频无线调试器固件，支持 **2.4G / 5G Wi-Fi 6 UDP 透传**、**64 字节 CAN-FD + BRS（1M / 5M）**、**外设硬件级 CAN ID 范围滤波**、**UART 自动成帧（`AUTO` / `A55A` / `RAW` / `BIN_A55A`）**、**ST7735 128×128 彩屏交互**，以及 **免装软件网页端调参 / 无线 OTA / 图片与 GIF 自动转码**。
