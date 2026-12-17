@@ -91,3 +91,17 @@ idf.py -p COM17 flash monitor
 - **`hardware/ad_lib/`**：配套原理图库 `myad_lib.SchLib` 与 PCB 封装库 `myad_lib.PcbLib`（工程内已通过 `..\..\ad_lib\` 相对路径直接引用）
 - **`hardware/PCB1.step`**：整板 3D STEP 模型
 - **`hardware/LCD.png`**：1.44 寸彩屏参考图
+
+### 外壳 3D 模型与 3D 打印装配说明
+
+- **整体外壳与按键 3D 模型**：[`hardware/3d-model/Rotor-C5-3D-Model.zip`](hardware/3d-model/Rotor-C5-3D-Model.zip)
+
+3D 打印受材料收缩与打印公差影响，组装前请注意以下 3 处修整与填充：
+
+1. **屏幕修改处**：因 3D 打印公差可能导致屏幕无法直接装入，需要用手工刀适当修整屏幕边缘对应的 3D 打印壳体位置。
+2. **按键修改处**：需要用手工刀修整图中标注的 **1** 和 **2** 两处位置，避免因 3D 打印误差导致按键塞不进去，或导致整块 PCB 无法顺利装入外壳。
+3. **屏幕背面支撑**：屏幕背面与后背 PCB 板之间的空隙，尽量使用**单面泡沫胶**填充，以保证屏幕稳固、不会向内塌陷。
+
+| 屏幕边缘修整位置 | 按键 1 / 2 号位置修整参考 |
+| :---: | :---: |
+| ![屏幕3D模型修改处](hardware/3d-model/screen_trim_note.png) | ![按键3D模型修改处](hardware/3d-model/button_trim_note.png) |
