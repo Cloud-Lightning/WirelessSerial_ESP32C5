@@ -80,3 +80,14 @@ idf.py build
 idf.py -p COM17 flash monitor
 ```
 *(Linux / macOS 将 `COM17` 替换为 `/dev/ttyACM0` 或 `/dev/cu.usbmodem*`)*
+
+---
+
+## 硬件开源文件（Altium Designer）
+
+本仓库 `hardware/` 目录已完整开源 ESP32-C5 无线调试器的原理图、PCB、封装库与 3D 结构模型，全部采用相对路径组织，下载后用 Altium Designer 直接打开即可正常关联库文件：
+
+- **`hardware/ad_prj/Wireless_Serial_Esp32c5/Wireless_Serial_Esp32c5.PrjPcb`**：Altium Designer 完整工程（含原理图 `Sheet1.SchDoc`、PCB `PCB1.PcbDoc`、BOM 表与 OutJob 输出配置）
+- **`hardware/ad_lib/`**：配套原理图库 `myad_lib.SchLib` 与 PCB 封装库 `myad_lib.PcbLib`（工程内已通过 `..\..\ad_lib\` 相对路径直接引用）
+- **`hardware/PCB1.step`**：整板 3D STEP 模型
+- **`hardware/LCD.png`**：1.44 寸彩屏参考图
